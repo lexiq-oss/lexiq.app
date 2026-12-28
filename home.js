@@ -21,7 +21,7 @@ function show(name, color) {
 show("oss", "#b9a9f0");
 
 for (const row of document.querySelectorAll("[data-product]")) {
-  const on = () => show(row.dataset.product, row.dataset.peel);
+  const on = () => show(row.dataset.product === "fastacro" ? "oss" : row.dataset.product, row.dataset.peel);
   const off = () => show("oss", "#b9a9f0");
   row.addEventListener("pointerenter", on);
   row.addEventListener("pointerleave", off);
