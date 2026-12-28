@@ -17,6 +17,9 @@
 .swatches { list-style: none; margin: 32px 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(92px, 1fr)); }
 .swatches + .swatches { margin-top: 12px; }
 .swatches button { width: 100%; height: 128px; border: 0; padding: 12px; display: flex; flex-direction: column; justify-content: space-between; text-align: left; font: 500 .8125rem "JetBrains Mono", monospace; cursor: pointer; }
+.swatches .i { position: absolute; top: 10px; right: 10px; opacity: 0; scale: .6; transition: opacity .15s, scale .15s; }
+.swatches button { position: relative; }
+.swatches button:is(:hover, :focus-visible):not(.done) .i:nth-of-type(1), .swatches .done .i:nth-of-type(2) { opacity: 1; scale: 1; }
 .accents button { height: 88px; }
 .swatches button:focus-visible { outline-offset: -5px; outline-color: currentColor; }
 .type { margin-top: 28px; display: grid; gap: 20px; }
