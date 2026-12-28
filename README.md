@@ -1,15 +1,24 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/lexiq-oss/.github/main/profile/assets/lockup-on-dark.svg">
+  <img src="https://raw.githubusercontent.com/lexiq-oss/.github/main/profile/assets/lockup.svg" width="360" alt="lexiq-oss">
+</picture>
+
 # lexiq.app
 
-The Lexiq website: home, [brand assets](https://lexiq.app/brand/) and
-[privacy](https://lexiq.app/privacy/).
+The Lexiq website, with our products, [brand assets](https://lexiq.app/brand/) and [privacy page](https://lexiq.app/privacy/).
 
-Plain HTML, CSS and a little JavaScript, with no build step. GitHub Pages
-serves the `gh-pages` branch, so a push goes live in about a minute.
+Website: [lexiq.app](https://lexiq.app).
 
-To preview it, run `python3 -m http.server` here and open
-<http://localhost:8000>.
+## Change it
 
-The Lexiq Writer site is the `gh-pages` branch of
-[lexiq-oss/writer](https://github.com/lexiq-oss/writer/tree/gh-pages).
+The pages are plain HTML, CSS and a little JavaScript, with no build step. Preview them with:
 
-See [LICENSE](LICENSE). The logos and names are not open source.
+```sh
+python3 -m http.server
+```
+
+A push to `gh-pages` goes live in about a minute.
+
+## License
+
+The text, design, names and logos belong to Lexiq. The fonts and icons have their own open licenses. See [LICENSE](LICENSE).
