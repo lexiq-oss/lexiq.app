@@ -109,7 +109,7 @@ footer a { color: inherit; }
 .doc .rows { margin-bottom: 0; }
 .doc .code { position: relative; }
 .doc .code pre { padding-right: 60px; }
-.copy { position: absolute; top: 8px; right: 8px; display: grid; place-items: center; width: 40px; height: 40px; border: 0; border-radius: 9px; background: none; color: var(--soft); cursor: pointer; transition: background-color .15s, scale .12s; }
+.copy { position: absolute; top: 8px; right: 8px; display: grid; place-items: center; width: 40px; height: 40px; border: 0; border-radius: 9px; background: var(--tint); color: var(--soft); cursor: pointer; transition: background-color .15s, scale .12s; }
 .copy:hover { background: var(--line); color: var(--text); }
 .copy:active { scale: .92; }
 .copy .i { grid-area: 1 / 1; transition: opacity .15s, scale .15s; }
