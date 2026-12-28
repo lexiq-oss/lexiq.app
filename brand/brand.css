@@ -1,0 +1,23 @@
+.brand { padding-top: clamp(32px, 6vw, 72px); }
+.brand .lead { font-size: 1.25rem; color: var(--soft); margin: 20px 0 32px; }
+.brand section { padding-top: clamp(64px, 9vw, 112px); }
+.brand section p { margin-top: 14px; max-width: 42em; color: var(--soft); }
+.brand h3 { margin-top: 48px; }
+.fig { width: 100%; height: auto; margin-top: 28px; border-radius: 16px; background: var(--lavender-50); }
+.rules { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); gap: 0 48px; }
+.logos { list-style: none; margin: 32px 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 480px), 1fr)); gap: 48px; }
+.logos li { display: grid; grid-template-columns: 1fr 1fr; }
+.logos li > div { display: grid; place-items: center; padding: 40px 24px; }
+.logos img { width: 100%; max-width: 210px; height: 56px; object-fit: contain; }
+.on-light { background: var(--lavender-50); border-radius: 24px 0 0 24px; }
+.on-dark { background: var(--lavender-950); border-radius: 0 24px 24px 0; }
+@media (prefers-color-scheme: dark) { .on-dark { background: #000; } }
+.logos p { grid-column: 1 / -1; display: flex; flex-wrap: wrap; gap: 4px 24px; }
+.logos b { color: var(--text); font-family: Lexend; flex-basis: 100%; }
+.swatches { list-style: none; margin: 32px 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(92px, 1fr)); }
+.swatches + .swatches { margin-top: 12px; }
+.swatches button { width: 100%; height: 128px; border: 0; padding: 12px; display: flex; flex-direction: column; justify-content: space-between; text-align: left; font: 500 .8125rem "JetBrains Mono", monospace; cursor: pointer; }
+.accents button { height: 88px; }
+.swatches button:focus-visible { outline-offset: -5px; outline-color: currentColor; }
+.type { margin-top: 28px; display: grid; gap: 20px; }
+.brand section .type p { color: var(--text); margin: 0; max-width: none; }
